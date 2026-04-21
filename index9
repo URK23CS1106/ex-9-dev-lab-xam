@@ -1,0 +1,73 @@
+✅ STEP 1 – Clone the Repository
+git clone https://github.com/Luepiga/sample-.git
+cd sample-
+
+👉 Check files:
+
+dir
+✅ STEP 2 – Create / Modify README
+
+👉 If README does NOT exist:
+
+New-Item README.md
+
+👉 Add content:
+
+Add-Content README.md "My DevOps Project"
+Add-Content README.md "This is my GitHub experiment"
+Add-Content README.md "Updated content"
+
+👉 Check:
+
+Get-Content README.md
+✅ STEP 3 – Remove Error Folder (IMPORTANT ⚠️)
+
+👉 If you have 9/ error:
+
+Remove-Item -Recurse -Force .\9\.git
+✅ STEP 4 – Add Files
+git add .
+
+👉 Check:
+
+git status
+✅ STEP 5 – Commit
+git commit -m "docs: update README with content"
+✅ STEP 6 – Push to GitHub
+
+👉 First check branch:
+
+git branch
+If it shows:
+* main
+
+👉 Run:
+
+git push origin main
+OR if it shows:
+* master
+
+👉 Run:
+
+git push origin master
+⚠️ If push fails (branch fix)
+git branch -M main
+git push origin main
+✅ FINAL OUTPUT (What you will see)
+
+✔ Commit success:
+
+[main abc123] docs: update README with content
+ 1 file changed, 3 insertions(+)
+
+✔ Push success:
+
+To https://github.com/Luepiga/sample-.git
+ * [new branch] main -> main
+🎯 FINAL SHORT COMMANDS (EXAM)
+git clone https://github.com/Luepiga/sample-.git
+cd sample-
+New-Item README.md
+Add-Content README.md "Updated content"
+git add .
+git commit -m "update README"
